@@ -1,0 +1,36 @@
+# Secrets
+.env
+apikey.txt
+config.py
+
+# Databases & generated case data
+*.db
+*.sqlite
+*.sqlite3
+data/cases/*
+!data/cases/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Reports / logs
+*.log
+exports/
+
+# Local assistant settings
+.claude/

@@ -1,0 +1,26 @@
+# TRACEINTEL theme. Dark ("night shift") is the default; the in-app toggle
+# switches to light ("evidence lab") at runtime. Fonts load from Google Fonts.
+[theme]
+base = "dark"
+primaryColor = "#5FE3CF"
+backgroundColor = "#081215"
+secondaryBackgroundColor = "#0C1B1F"
+textColor = "#E4EEEB"
+borderColor = "#1C3438"
+linkColor = "#5FE3CF"
+baseRadius = "6px"
+showWidgetBorder = true
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+headingFont = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+headingFontWeights = [800, 750, 700, 650, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#0A161A"
+secondaryBackgroundColor = "#0F2125"
+
+[server]
+maxUploadSize = 250
+
+[browser]
+gatherUsageStats = false

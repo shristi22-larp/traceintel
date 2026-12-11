@@ -1,0 +1,23 @@
+# TRACEINTEL — AI-Powered Digital Forensics Intelligence Platform
+# Core
+streamlit>=1.40.0
+sqlmodel>=0.0.22
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# Visualization
+plotly>=5.20.0
+networkx>=3.2
+pyvis>=0.3.2
+
+# AI
+google-genai>=0.3.0
+
+# Reporting
+reportlab>=4.0.0
+
+# Media / misc
+pillow>=10.0.0
+
+# Testing (dev)
+pytest>=8.0.0
